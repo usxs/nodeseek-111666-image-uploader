@@ -12,17 +12,21 @@
 
 ## 界面预览
 
-![编辑器工具栏：传图 / 图库 / 16 图床已就绪](docs/images/toolbar-ready.png)
+以下均为在真实 NodeSeek 页面上的使用截图。
 
-| 16 图床未就绪（红色，可点击） | 111666 图库 · 浅色 |
+**编辑器工具栏**
+
+| 16 图床已就绪（绿色，不可点击） | 16 图床未就绪（红色，可点击） |
 | --- | --- |
-| ![未就绪状态](docs/images/toolbar-notready.png) | ![图库浅色界面](docs/images/gallery-light.png) |
+| ![编辑器工具栏：传图 / 图库 / 16 图床已就绪](docs/images/toolbar-ready.png) | ![编辑器工具栏：16 图床未就绪](docs/images/toolbar-notready.png) |
 
-| 111666 图库 · 深色 | 移动端（390px 窄屏） |
-| --- | --- |
-| ![图库深色界面](docs/images/gallery-dark.png) | <img src="docs/images/gallery-mobile.png" width="300" alt="移动端图库界面"> |
+**111666 图库 · 空状态**
 
-> 预览图使用与 NodeSeek 当前线上编辑器相同的 DOM 结构（`.md-editor` / `.mde-toolbar` / CodeMirror 5）的测试页截取，示例图片为自动生成的壁纸；实际的凭证获取、上传与删除均对接真实的 111666.best。
+![111666 图库空状态](docs/images/gallery-empty.png)
+
+**111666 图库 · 上传图片后**
+
+![111666 图库上传图片后](docs/images/gallery-filled.png)
 
 ## 功能特性
 
@@ -193,13 +197,12 @@ nodeseek-111666-image-uploader/
 ├── LICENSE                                   # MIT License
 ├── .gitignore
 └── docs/
-    └── images/                               # README 预览图
+    └── images/                               # README 横幅与真实 NodeSeek 页面截图
         ├── banner.png
         ├── toolbar-ready.png
         ├── toolbar-notready.png
-        ├── gallery-light.png
-        ├── gallery-dark.png
-        └── gallery-mobile.png
+        ├── gallery-empty.png
+        └── gallery-filled.png
 ```
 
 ## 更新日志
